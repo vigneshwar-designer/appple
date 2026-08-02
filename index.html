@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Experience the future of premium technology. Apple-inspired design and engineering engineered to elevate your daily workflows.">
+  <title>Apple - Think Different. Experience the Future.</title>
+
+  <!-- Premium Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Premium Preloader -->
+  <div id="preloader">
+    <div class="preloader-glass-container">
+      <div class="preloader-glow"></div>
+      <div class="ring-wrapper">
+        <svg class="loading-ring" viewBox="0 0 100 100">
+          <circle class="loading-ring-bg" cx="50" cy="50" r="45"></circle>
+          <circle class="loading-ring-progress" cx="50" cy="50" r="45"></circle>
+        </svg>
+      </div>
+      <img src="assets/960px-Apple_logo_white.svg.webp" alt="Apple Logo" class="preloader-logo">
+      <div class="preloader-progress">0%</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- STICKY GLASS NAVBAR -->
+  <header class="navbar-header">
+    <div class="container nav-container">
+
+      <!-- Brand Logo -->
+      <a href="#home" class="nav-logo">
+        <img src="assets/960px-Apple_logo_white.svg.webp" alt="Apple Logo" class="logo-icon">
+        <span>Apple</span>
+      </a>
+
+      <!-- Center Navigation Links -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Search Icon -->
+        <button class="nav-icon-btn" aria-label="Search">
+          <svg class="nav-icon" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Shopping Bag Icon -->
+        <button class="nav-icon-btn" aria-label="Cart">
+          <svg class="nav-icon" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN LANDING PAGE CONTENT -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow-container">
+        <div class="glow-circle glow-circle-1"></div>
+        <div class="glow-circle glow-circle-2"></div>
+        <div class="glow-circle glow-circle-3"></div>
+      </div>
+      <!-- Premium Particle Canvas -->
+      <canvas id="hero-particles"></canvas>
+      <div class="container hero-container">
+
+        <!-- Left Side Content -->
+        <div class="hero-content">
+          <span class="hero-label">Introducing</span>
+          <h1 class="hero-title ">iPhone 17 Pro Max<br>Built for Apple Intelligence.</h1>
+          <p class="hero-desc">Powered by the A18 Pro chip, featuring a durable titanium design,
+            an advanced Pro camera system, and all day battery life.</p>
+          <div class="hero-btn-group">
+            <a href="#products" class="btn-primary">Buy</a>
+            <a href="#features" class="btn-secondary">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Right Side 3D Product Model -->
+        <div class="hero-device-wrapper">
+          <div class="hero-model-glow"></div>
+          <model-viewer id="iphone-3d-model" src="assets/models/17 pro max.glb" alt="Apple iPhone 17 Pro Max 3D model"
+            poster="assets/hero_device.png" loading="eager" reveal="auto" auto-rotate camera-controls disable-zoom
+            shadow-intensity="1" shadow-softness="0.5" exposure="1.2" environment-image="neutral"
+            interaction-prompt="none" camera-orbit="0deg 75deg 100%" field-of-view="30deg">
+          </model-viewer>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. PRODUCT SHOWCASE SECTION -->
+    <section id="products" class="section-padding">
+      <div class="container">
+
+        <div class="section-title-wrapper">
+          <span class="section-label">Product Showcase</span>
+          <h2 class="section-title">Explore Our Products</h2>
+          <p class="section-subtitle">Beautifully designed for performance and simplicity.</p>
+        </div>
+
+        <!-- CSS grid Showcase Bento -->
+        <div class="product-grid">
+
+          <!-- Product 1: Laptop (Spans 2 columns) -->
+          <article class="product-card laptop-card reveal">
+            <div class="card-content">
+              <h3 class="card-title">MacBook Air</h3>
+              <p class="card-desc">Supercharged by the M4 chip.Incredibly thin, incredibly capable.</p>
+              <a href="#contact" class="card-action-btn">
+                <span>Learn More </span>
+                <svg class="arrow-icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+            <div class="card-image-wrapper">
+              <img src="assets/product_laptop.png" alt="QuantumBook Pro Open Laptop" class="card-img">
+            </div>
+          </article>
+
+          <!-- Product 2: Phone -->
+          <article class="product-card reveal reveal-delay-1">
+            <div class="card-content">
+              <h3 class="card-title">iPhone 16 Pro</h3>
+              <p class="card-desc">Titanium. Powerful.Built for Apple Intelligence.</p>
+              <a href="#contact" class="card-action-btn">
+                <span>Learn More</span>
+                <svg class="arrow-icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+            <div class="card-image-wrapper">
+              <img src="assets/product_phone.png" alt="AuraPhone Ultra Smartphone Back View" class="card-img">
+            </div>
+          </article>
+
+          <!-- Product 3: Tablet -->
+          <article class="product-card reveal">
+            <div class="card-content">
+              <h3 class="card-title">iPad Pro</h3>
+              <p class="card-desc">The thinnest Apple product ever.Powered by the M4 chip.</p>
+              <a href="#contact" class="card-action-btn">
+                <span>Learn More</span>
+                <svg class="arrow-icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+            <div class="card-image-wrapper">
+              <img src="assets/product_tablet.png" alt="NexusPad Slate Tablet" class="card-img">
+            </div>
+          </article>
+
+          <!-- Product 4: Watch -->
+          <article class="product-card reveal reveal-delay-1">
+            <div class="card-content">
+              <h3 class="card-title">Apple Watch Series</h3>
+              <p class="card-desc">Active Noise Cancellation.Personalized Spatial Audio.</p>
+              <a href="#contact" class="card-action-btn">
+                <span>Learn More</span>
+                <svg class="arrow-icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+            <div class="card-image-wrapper">
+              <img src="assets/product_watch.png" alt="Chronos Watch Health telemetry Face" class="card-img">
+            </div>
+          </article>
+
+          <!-- Product 5: Earbuds -->
+          <article class="product-card reveal reveal-delay-2">
+            <div class="card-content">
+              <h3 class="card-title">AirPods Pro</h3>
+              <p class="card-desc">Active Noise Cancellation.Personalized Spatial Audio.</p>
+              <a href="#contact" class="card-action-btn">
+                <span>Learn More</span>
+                <svg class="arrow-icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+            <div class="card-image-wrapper">
+              <img src="assets/product_earbuds.png" alt="NovaPods Pro Wireless Earbuds" class="card-img">
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <section id="features" class="section-padding">
+      <div class="container">
+
+        <div class="section-title-wrapper">
+          <span class="section-label">Innovation</span>
+          <h2 class="section-title">Engineered to Excel</h2>
+          <p class="section-subtitle">A seamless synergy of hardware and intelligence.</p>
+        </div>
+
+        <div class="features-grid">
+
+          <!-- Card 1: Lightning -->
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="feature-title">Apple Silicon</h3>
+            <p class="feature-desc">Industry leading performance with exceptional power efficiency.</p>
+          </div>
+
+          <!-- Card 2: Shield -->
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Privacy</h3>
+            <p class="feature-desc">Privacy is built into every Apple product from the ground up.</p>
+          </div>
+
+          <!-- Card 3: Cloud Connected -->
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Seamless Ecosystem</h3>
+            <p class="feature-desc">Move effortlessly between iPhone, Mac, iPad, Watch and AirPods.</p>
+          </div>
+
+          <!-- Card 4: AI Powered -->
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24">
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                </path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Apple Intelligence</h3>
+            <p class="feature-desc">Helpful AI features designed with powerful privacy protections.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. STATISTICS SECTION -->
+    <section class="stats-section section-padding">
+      <div class="container stats-grid">
+
+        <!-- Stat Item 1 -->
+        <div class="stats-item reveal">
+          <span class="stats-number" data-target="50" data-suffix="+">0</span>
+          <span class="stats-label">Years of Innovation
+          </span>
+        </div>
+
+        <!-- Stat Item 2 -->
+        <div class="stats-item reveal reveal-delay-1">
+          <span class="stats-number" data-target="150" data-suffix="+">0</span>
+          <span class="stats-label">Countries & Regions</span>
+        </div>
+
+        <!-- Stat Item 3 -->
+        <div class="stats-item reveal reveal-delay-2">
+          <span class="stats-number" data-target="2" data-suffix="B+">0</span>
+          <span class="stats-label">Active Devices</span>
+        </div>
+
+        <!-- Stat Item 4 -->
+        <div class="stats-item reveal reveal-delay-3">
+          <span class="stats-number" data-target="100" data-suffix="%">0</span>
+          <span class="stats-label">Designed for Privacy</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. PREMIUM GALLERY SECTION -->
+    <section id="gallery" class="section-padding">
+      <div class="container">
+
+        <div class="section-title-wrapper">
+          <span class="section-label">DESIGN</span>
+          <h2 class="section-title">Crafted to Perfection.</h2>
+          <p class="section-subtitle">
+            Every detail is thoughtfully engineered from premium materials to advanced technology to deliver an
+            experience that's beautifully simple.
+          </p>
+        </div>
+
+        <!-- Grid gallery with layout span -->  
+        <div class="gallery-grid">
+
+          <!-- Item 1: Titanium (Large) -->
+          <div class="gallery-item span-2-col span-2-row reveal">
+            <img src="assets/gallery_1.jpg" alt="Close-up of premium brushed titanium surface" class="gallery-img">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4>Titanium Design</h4>
+                <p>Precision crafted aerospace grade titanium for exceptional durability and an incredibly lightweight
+                  feel.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Optical Laser -->
+          <div class="gallery-item reveal reveal-delay-1">
+            <img src="assets/gallery_2.png" alt="Futuristic blue laser shining through layered glass panel"
+              class="gallery-img">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4>Pro Camera System</h4>
+                <p>Capture extraordinary detail with advanced optics, intelligent imaging, and powerful computational
+                  photography.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Carbon Finish (Spans columns) -->
+          <div class="gallery-item span-2-col reveal">
+            <img src="assets/gallery_4.png" alt="Macro detail of glossy carbon fiber pattern" class="gallery-img">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4>Premium Finish</h4>
+                <p>Every surface is refined with meticulous craftsmanship, creating a seamless balance of beauty and
+                  strength.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Fluid Liquid -->
+          <div class="gallery-item reveal">
+            <img src="assets/gallery_5.png" alt="Silver liquid sculpture reflecting studio glow" class="gallery-img">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4>Apple Silicon</h4>
+                <p>Designed for remarkable speed, intelligent performance, and extraordinary power efficiency.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Hologram -->
+          <div class="gallery-item reveal reveal-delay-1">
+            <img src="assets/gallery_6.png" alt="Holographic neon user interface elements glowing" class="gallery-img">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4>Apple Intelligence</h4>
+                <p>Powerful personal intelligence that helps you write, create, and communicate while protecting your
+                  privacy.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS SECTION -->
+    <section id="reviews" class="section-padding">
+      <div class="container">
+
+        <div class="section-title-wrapper">
+          <span class="section-label">Testimonials</span>
+          <h2 class="section-title ">What People Say</h2>
+          <p class="section-subtitle">Real experiences shared by our community of professionals.</p>
+        </div>
+
+        <!-- Slider container -->
+        <div class="testimonials-slider-wrapper reveal">
+          <div class="testimonials-track">
+
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+              </div>
+              <p class="testimonial-text">"The hardware feels incredibly refined. Every interaction is fast and
+                effortless."</p>
+              <div class="testimonial-user">
+                <img src="assets/avatar_1.png" alt="Marcus Sterling Portrait" class="user-avatar">
+                <div class="user-info">
+                  <h5>Marcus Sterling</h5>
+                  <p>— Product Designer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+              </div>
+              <p class="testimonial-text">"The ecosystem is what keeps me coming back. Everything works together
+                beautifully."</p>
+              <div class="testimonial-user">
+                <img src="assets/avatar_2.png" alt="Elena Rostova Portrait" class="user-avatar">
+                <div class="user-info">
+                  <h5>Elena Rostova</h5>
+                  <p>— Software Developer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+              </div>
+              <p class="testimonial-text">"Battery life, performance, and design it's hard to find a better balance."
+              </p>
+              <div class="testimonial-user">
+                <img src="assets/avatar_3.png" alt="Justin Vance Portrait" class="user-avatar">
+                <div class="user-info">
+                  <h5>Justin Vance</h5>
+                  <p>— Creative Professional</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                <svg class="star-icon" viewBox="0 0 24 24">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+              </div>
+              <p class="testimonial-text">"Ecosystem integration is seamless. Dragging, dropping, casting, and editing
+                across multi slate terminals works without any latency."</p>
+              <div class="testimonial-user">
+                <img src="assets/avatar_4.png" alt="Sasha Lin Portrait" class="user-avatar">
+                <div class="user-info">
+                  <h5>Sasha Lin</h5>
+                  <p>Tech Founder & CEO</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Pagination Dots -->
+          <div class="slider-pagination"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. FAQ ACCORDION SECTION -->
+    <section id="faq" class="section-padding">
+      <div class="container">
+
+        <div class="section-title-wrapper">
+          <span class="section-label">Details</span>
+          <h2 class="section-title ">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know about the ecosystem.</p>
+        </div>
+
+        <div class="faq-accordion-container reveal">
+
+          <!-- Accordion Question 1 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Why Apple?</span>
+              <svg class="faq-icon-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-content">
+                Apple designs hardware, software, and services together,creating a seamless user experience.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Question 2 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Is Apple Intelligence private?</span>
+              <svg class="faq-icon-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-content">
+                Apple Intelligence is designed with on device processing and privacy focused technologies.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Question 3 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Do Apple devices work together?</span>
+              <svg class="faq-icon-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes. Features like AirDrop, Handoff, Continuity,Universal Clipboard, and iCloud connect your Apple
+                devices seamlessly.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Question 4 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Where can I buy Apple products?</span>
+              <svg class="faq-icon-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-content">
+                Apple products are available through Apple Stores, Apple Online Store, and authorized resellers.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. CALL TO ACTION SECTION -->
+    <section id="contact" class="section-padding cta-section">
+      <div class="cta-glow-wrapper"></div>
+      <div class="container">
+        <div class="cta-container reveal">
+          <h2 class="cta-title">Experience the Best of Apple</h2>
+          <p class="cta-desc">Explore Apple's latest products and innovations.</p>
+          <div class="cta-btn-group">
+            <button class="btn-primary">Explore Products</button>
+            <button class="btn-secondary">Contact Us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. FOOTER SECTION -->
+  <footer class="footer">
+    <div class="container">
+
+      <!-- Footer Columns -->
+      <div class="footer-grid">
+
+        <!-- Col 1 -->
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">About Apple</a></li>
+            <li><a href="#home" class="footer-link">Newsroom</a></li>
+            <li><a href="#home" class="footer-link">Careers</a></li>
+            <li><a href="#home" class="footer-link">Investors</a></li>
+            <li><a href="#home" class="footer-link">Ethics & Compliance</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-column">
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="#products" class="footer-link">iPhone</a></li>
+            <li><a href="#products" class="footer-link">iPad</a></li>
+            <li><a href="#products" class="footer-link">Apple Watch</a></li>
+            <li><a href="#products" class="footer-link">AirPods</a></li>
+            <li><a href="#products" class="footer-link">Apple TV</a></li>
+            <li><a href="#products" class="footer-link">Vision Pro</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#faq" class="footer-link">Apple Music</a></li>
+            <li><a href="#faq" class="footer-link">Apple TV+</a></li>
+            <li><a href="#faq" class="footer-link">Apple Arcade</a></li>
+            <li><a href="#faq" class="footer-link">Apple Fitness+</a></li>
+            <li><a href="#faq" class="footer-link">iCloud</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#faq" class="footer-link">Support</a></li>
+            <li><a href="#faq" class="footer-link">Community</a></li>
+            <li><a href="#faq" class="footer-link">Warranty</a></li>
+            <li><a href="#faq" class="footer-link">Repair</a></li>
+            <li><a href="#faq" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-column">
+          <h4>Social</h4>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">Instagram</a></li>
+            <li><a href="#home" class="footer-link">YouTube</a></li>
+            <li><a href="#home" class="footer-link">LinkedIn</a></li>
+            <li><a href="#home" class="footer-link">X (Twitter)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <p class="copyright">Copyright © 2026 Apple Inc.All rights reserved.</p>
+          <ul class="footer-legal-links">
+            <li><a href="#home" class="footer-legal-link">Privacy Policy</a></li>
+            <li><a href="#home" class="footer-legal-link">Terms of Service</a></li>
+            <li><a href="#home" class="footer-legal-link">Sales & Refunds</a></li>
+          </ul>
+        </div>
+
+        <!-- Interactive Language Selector -->
+        <div class="lang-selector-wrapper">
+          <button class="lang-selector-btn" aria-haspopup="true">
+            <svg class="nav-icon" style="width:16px; height:16px;" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+              </path>
+            </svg>
+            <span>English</span>
+            <svg class="nav-icon" style="width:12px; height:12px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="3">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul class="lang-dropdown-menu">
+            <li><button class="lang-option">English</button></li>
+            <li><button class="lang-option">Français</button></li>
+            <li><button class="lang-option">Deutsch</button></li>
+            <li><button class="lang-option">日本語</button></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="back-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width: 20px; height: 20px;">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- GSAP & Model-Viewer Support (Local) -->
+  <script src="gsap.min.js"></script>
+  <script src="ScrollTrigger.min.js"></script>
+  <script type="module" src="model-viewer.min.js"></script>
+
+  <!-- Interactive JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
